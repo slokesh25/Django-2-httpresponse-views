@@ -3,8 +3,8 @@ from django.http import HttpResponse
 
 # Create your views here.
 
-def vinoth(request):
-    return HttpResponse('<h1> vinoth is good boy</h1>')
+def lokesh(request):
+    return HttpResponse('<h1> LOKESH is the Best Enterpreneur</h1>')
 
-def sandhya(request):
-    return HttpResponse('<h1> sandhya is best akka for vinoth</h1>')
+def risha(request):
+    return HttpResponse('<h1> RISHA is My Bussiness Partner </h1>')

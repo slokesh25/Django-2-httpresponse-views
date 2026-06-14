@@ -20,8 +20,8 @@ from app1.views import *
 
 urlpatterns = [
     path('admin/', admin.site.urls),
-    path('vinoth/',vinoth,name='vinoth'),
-    path('sandhya/',sandhya,name='akka'),
+    path('lokesh/',lokesh,name='lokesh'),
+    path('risha/',risha,name='risha'),
 
 
 ]
